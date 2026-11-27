@@ -21,13 +21,13 @@ Every configuration trains the same 12 layer transformer (`d_model = 768`, `6` h
 
 ![d12 nanochat Pretraining: Optimizer Comparison](nanochat/logs/d12_comparison.png)
 
-| Optimizer | Tuning | Backend (`optim.py`) | Matrix LR | Warmdown / Final LR | Momentum / Boost | Val bpb ↓ | CORE ↑ | Source / Log |
-| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Muon** | Stock (Karpathy) | `muon_adamw_plain` | `0.020` | `0.65` / `0.05×` | `0.90` (const.) | 0.8253 | 0.1664 | Paper (Table 2) |
-| **AdamW** | Stock (Karpathy) | `adamw_only` | `3e-4` | `0.65` / `0.05×` | `β₁=0.80`, `β₂=0.95` | 0.8579 | 0.1143 | Paper (Table 2) |
-| **Muon** | Ours (tuned) | `muon_adamw_plain` | `0.008` | `0.65` / `0.05×` | `0.90` (const.) | **0.8151** | **0.1704** | [`62943994`](nanochat/logs/nanochat-train-62943994.out) |
-| **AdamW** | Ours (tuned) | `adamw_only` | `0.002` | `0.65` / `0.05×` | `β₁=0.80`, `β₂=0.95` | 0.8253 | 0.1462 | [`62943995`](nanochat/logs/nanochat-train-62943995.out) |
-| **SG-TheoPouLA** | Ours | `tula_adamw_fused` | `0.010` | `0.45` / `0.05×` | `β₁=0.82`, `3e-4 → 1e-11` | 0.8204 | 0.1700 | [`62984644`](nanochat/logs/nanochat-train-62984644.out) |
+| Optimizer | Tuning | Backend (`optim.py`) | Matrix LR | Val bpb ↓ | CORE ↑ | Source / Log |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **Muon** | Stock (Karpathy) | `muon_adamw_plain` | `0.020` | 0.8253 | 0.1664 | Paper (Table 2) |
+| **AdamW** | Stock (Karpathy) | `adamw_only` | `3e-4` | 0.8579 | 0.1143 | Paper (Table 2) |
+| **Muon** | Ours (tuned) | `muon_adamw_plain` | `0.008` | **0.8151** | **0.1704** | [`62943994`](nanochat/logs/nanochat-train-62943994.out) |
+| **AdamW** | Ours (tuned) | `adamw_only` | `0.002` | 0.8253 | 0.1462 | [`62943995`](nanochat/logs/nanochat-train-62943995.out) |
+| **SG-TheoPouLA** | Ours | `tula_adamw_fused` | `0.010` | 0.8204 | 0.1700 | [`62984644`](nanochat/logs/nanochat-train-62984644.out) |
 
 
 **Key takeaway:** Retuning the upstream configurations substantially strengthens both baselines over their stock defaults. Against these tuned baselines, and without maintaining second-moment matrix state or running iterative matrix orthogonalization, **SG-TheoPouLA** clearly outperforms **AdamW** on both validation loss and `CORE`, while matching **Muon** on downstream `CORE` accuracy within seed variance.
