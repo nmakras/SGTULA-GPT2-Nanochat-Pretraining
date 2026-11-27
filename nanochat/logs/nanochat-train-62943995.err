@@ -1,0 +1,10 @@
+2026-11-26 08:55:38,030 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-11-26 10:23:28,860 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995/model_005000.pt
+2026-11-26 10:23:28,864 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995/meta_005000.json
+2026-11-26 10:23:31,273 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995/optim_005000_rank1.pt
+2026-11-26 10:23:31,536 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995/optim_005000_rank2.pt
+2026-11-26 10:23:31,549 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995/optim_005000_rank3.pt
+2026-11-26 10:23:33,033 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995/optim_005000_rank0.pt
+2026-11-26 10:24:05,608 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-11-26 10:24:05,614 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_adamw_only_62943995 with step 5000
+2026-11-26 10:24:07,920 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 2048, 'vocab_size': 65536, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}

@@ -1,0 +1,10 @@
+2026-11-26 18:42:41,572 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-11-26 20:17:33,355 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644/model_005000.pt
+2026-11-26 20:17:33,360 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644/meta_005000.json
+2026-11-26 20:17:34,797 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644/optim_005000_rank1.pt
+2026-11-26 20:17:34,801 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644/optim_005000_rank3.pt
+2026-11-26 20:17:35,126 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644/optim_005000_rank2.pt
+2026-11-26 20:17:37,816 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644/optim_005000_rank0.pt
+2026-11-26 20:19:21,614 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-11-26 20:19:21,622 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /exports/csce/eddie/maths/groups/Langevin_samplers/GPT2_nanochat/cache/nanochat/base_checkpoints/d12_tula_adamw_fused_62984644 with step 5000
+2026-11-26 20:19:33,245 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 2048, 'vocab_size': 65536, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}

@@ -1,0 +1,9 @@
+cache/
+tools/
+nanochat/.venv/
+__pycache__/
+*.pyc
+nanochat/report.md
+wandb/
+.env
+*.tar.gz
